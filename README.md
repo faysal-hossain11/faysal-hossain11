@@ -1,6 +1,6 @@
 <!-- Banner -->
 <p align="center">
-  <img src="https://i.postimg.cc/QtGbmYBT/Blue-White-Modern-Online-Business-Webinar-Banner.png" alt="Banner" />
+  <img src="https://i.postimg.cc/SN8yTynR/Gemini-Generated-Image-3o5hdy3o5hdy3o5h.jpg" alt="Banner" />
 </p>
 
 <h1 align="center">Hi 👋, I'm Faysal Hossain</h1>
